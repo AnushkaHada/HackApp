@@ -1,7 +1,9 @@
 # HackApp
 
 2025 Community Hackathon Web App Dev Team!
+
 Runner up for "Most Creative"
+
 Collaborators: Sahana, Anushka, and Valentina
 
 Demonstration of website at: https://drive.google.com/file/d/1CfvH04H0qcdNq6IVpjPkin8wTzJ1dC-Y/view 
